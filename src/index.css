@@ -1,0 +1,137 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+:root {
+  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Better Dark Mode Contrast */
+[data-bs-theme="dark"] {
+  --bs-body-bg: #0f172a;
+  --bs-body-color: #f1f5f9;
+  --bs-tertiary-bg: #1e293b;
+  --bs-secondary-bg: #334155;
+}
+
+/* Card hover effect */
+.card {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15) !important;
+}
+
+/* Better Badge Contrast in Dark Mode */
+[data-bs-theme="dark"] .badge {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+[data-bs-theme="dark"] .bg-light {
+  background-color: #475569 !important;
+  color: #f1f5f9 !important;
+}
+
+[data-bs-theme="dark"] .text-body-secondary {
+  color: #94a3b8 !important;
+}
+
+/* Table Improvements */
+[data-bs-theme="dark"] .table {
+  --bs-table-bg: transparent;
+  --bs-table-color: #f1f5f9;
+  --bs-table-border-color: #334155;
+}
+
+[data-bs-theme="dark"] .table-light {
+  --bs-table-bg: #1e293b;
+  --bs-table-color: #f1f5f9;
+}
+
+/* Button Contrast */
+[data-bs-theme="dark"] .btn-outline-primary {
+  color: #60a5fa;
+  border-color: #60a5fa;
+}
+
+[data-bs-theme="dark"] .btn-outline-primary:hover {
+  background-color: #60a5fa;
+  color: #0f172a;
+}
+
+[data-bs-theme="dark"] .btn-outline-danger {
+  color: #f87171;
+  border-color: #f87171;
+}
+
+[data-bs-theme="dark"] .btn-outline-danger:hover {
+  background-color: #f87171;
+  color: #0f172a;
+}
+
+/* Form Controls */
+[data-bs-theme="dark"] .form-control,
+[data-bs-theme="dark"] .form-select {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: #f1f5f9;
+}
+
+[data-bs-theme="dark"] .form-control:focus,
+[data-bs-theme="dark"] .form-select:focus {
+  background-color: #1e293b;
+  border-color: #60a5fa;
+  color: #f1f5f9;
+  box-shadow: 0 0 0 0.25rem rgba(96, 165, 250, 0.25);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: #475569; border-radius: 3px; }
+::-webkit-scrollbar-track { background: #1e293b; }
+
+/* Auth Pages */
+.auth-bg {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+[data-bs-theme="dark"] .auth-card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+}
+
+/* Better Text Contrast Utilities */
+.text-high-contrast {
+  color: #f1f5f9 !important;
+}
+
+[data-bs-theme="dark"] .text-muted {
+  color: #94a3b8 !important;
+}
+
+/* Sidebar Active State */
+[data-bs-theme="dark"] .btn-light.active {
+  background-color: #3b82f6 !important;
+  color: #ffffff !important;
+  border-color: #3b82f6 !important;
+}
+
+/* Modal Improvements */
+[data-bs-theme="dark"] .modal-content {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+}
+
+[data-bs-theme="dark"] .modal-header {
+  border-color: #334155;
+}
+
+/* Toast Notifications */
+.toast-container {
+  z-index: 1060;
+}
